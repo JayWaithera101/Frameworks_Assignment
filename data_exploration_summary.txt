@@ -1,0 +1,41 @@
+=== Data Dimensions ===
+(10000, 6)
+
+=== Column Names ===
+['source_x', 'title', 'abstract', 'publish_time', 'authors', 'journal']
+
+=== Data Types ===
+source_x        object
+title           object
+abstract        object
+publish_time    object
+authors         object
+journal         object
+dtype: object
+
+=== First 5 Rows ===
+  source_x                                              title  ...                                            authors         journal
+0      PMC  Clinical features of culture-proven Mycoplasma...  ...                Madani, Tariq A; Al-Ghamdi, Aisha A  BMC Infect Dis
+1      PMC  Nitric oxide: a pro-inflammatory mediator in l...  ...  Vliet, Albert van der; Eiserich, Jason P; Cros...      Respir Res
+2      PMC    Surfactant protein-D and pulmonary host defense  ...                                    Crouch, Erika C      Respir Res
+3      PMC               Role of endothelin-1 in lung disease  ...  Fagan, Karen A; McMurtry, Ivan F; Rodman, David M      Respir Res
+4      PMC  Gene expression in epithelial cells in respons...  ...  Domachowske, Joseph B; Bonville, Cynthia A; Ro...      Respir Res
+
+[5 rows x 6 columns]
+
+=== Missing Values per Column ===
+source_x           0
+title              0
+abstract        2145
+publish_time       0
+authors          594
+journal           47
+dtype: int64
+
+=== Basic Statistics (numerical columns only) ===
+       source_x               title                                           abstract publish_time     authors   journal
+count     10000               10000                                               7855        10000        9406      9953
+unique        1                9898                                               7836         4160        9188      2064
+top         PMC  Inhaltsverzeichnis  This article is one of ten reviews selected fr...   2002-11-13  The Lancet  PLoS One
+freq      10000                   7                                                  9           86          23       697
+
